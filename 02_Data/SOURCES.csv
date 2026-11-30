@@ -1,0 +1,4 @@
+file,sha256,source_url,rights,status
+02_Data/1fpu.pdb,d17a97298f86a2118c04b9928ee583b344ac810d20e54f638d6b667d33575c8f,https://files.rcsb.org/download/1FPU.pdb,CC0 1.0 — raw wwPDB archive data; prior rights review,LOCAL_ONLY_UPLOAD_PENDING
+02_Data/1iep.pdb,577386b4b8bc58a570facba0c8a843386842caef5ed7b60106c685d0f68d4218,https://files.rcsb.org/download/1IEP.pdb,CC0 1.0 — raw wwPDB archive data; prior rights review,LOCAL_ONLY_UPLOAD_PENDING
+02_Data/STI.cif,2829bd3174ecf9e9dff3e76c080017fe5436858aa3d65756e4078615020a728c,https://files.rcsb.org/ligands/download/STI.cif,CC0 1.0 — raw wwPDB archive data; prior rights review,LOCAL_ONLY_UPLOAD_PENDING

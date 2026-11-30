@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.cxs
+*.zip
+*.log
+PRIVATE/
+AUTHOR_ONLY_DO_NOT_UPLOAD/
+.venv/
+venv/
