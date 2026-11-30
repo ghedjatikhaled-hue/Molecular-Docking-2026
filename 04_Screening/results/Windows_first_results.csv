@@ -1,0 +1,2 @@
+﻿id,status,best_score_kcal_mol,n_modes,validation_level
+DEMO_CAFFEINE,OK,-5.858,9,EXPLORATORY_UNVALIDATED

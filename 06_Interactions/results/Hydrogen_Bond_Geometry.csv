@@ -1,0 +1,15 @@
+﻿system,pair,protein_atom,direction,CX_DA_A,CX_HA_A,PLIP_DA_A,PLIP_HA_A,PLIP_DHA_deg,calc_DA_A,calc_HA_A,calc_DHA_deg
+native_imatinib,both,A:GLU286.OE2,ligand to protein,2.996,N/A,3.00,2.21,131.54,2.995906,2.211957,131.54457
+native_imatinib,both,A:THR315.OG1,ligand to protein,2.883,N/A,2.88,2.06,134.94,2.883189,2.061957,134.94071
+native_imatinib,both,A:MET318.N,protein to ligand,2.899,N/A,2.90,1.96,152.61,2.899270,1.955603,152.60576
+native_imatinib,both,A:ILE360.O,ligand to protein,2.668,N/A,2.67,1.82,137.58,2.668500,1.816115,137.57694
+native_imatinib,both,A:ASP381.N,protein to ligand,2.901,N/A,2.90,1.96,151.21,2.900704,1.964400,151.21494
+redocked_imatinib_windows,both,A:GLU286.OE2,ligand to protein,2.854,1.925,2.85,1.92,148.49,2.854471,1.924683,148.49327
+redocked_imatinib_windows,both,A:THR315.OG1,ligand to protein,2.984,2.248,2.98,2.25,127.08,2.983926,2.248108,127.08432
+redocked_imatinib_windows,both,A:MET318.N,protein to ligand,2.938,N/A,2.94,2.00,151.93,2.937924,1.998616,151.93073
+redocked_imatinib_windows,both,A:ILE360.O,ligand to protein,2.978,1.960,2.98,1.96,169.59,2.978356,1.959685,169.58519
+redocked_imatinib_windows,both,A:ASP381.N,protein to ligand,3.045,N/A,3.04,2.14,147.16,3.044622,2.136486,147.16390
+docked_nilotinib_linux,PLIP only,A:GLU286.OE2,ligand to protein,,,3.43,2.89,114.03,3.432507,2.894518,114.03383
+docked_nilotinib_linux,both,A:THR315.OG1,ligand to protein,3.033,2.119,3.03,2.12,149.61,3.032850,2.119032,149.61415
+docked_nilotinib_linux,both,A:MET318.N,protein to ligand,2.954,N/A,2.95,2.00,153.93,2.953611,2.003362,153.93009
+docked_nilotinib_linux,both,A:ASP381.N,protein to ligand,2.754,N/A,2.75,1.81,151.57,2.753774,1.813145,151.57482

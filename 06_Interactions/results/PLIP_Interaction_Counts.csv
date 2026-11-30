@@ -1,0 +1,4 @@
+﻿system,Hydrophobic Interactions,Hydrogen Bonds,Water Bridges,Salt Bridges,pi-Stacking,pi-Cation Interactions,Halogen Bonds,Metal Complexes,salt_bridges_supported_by_formal_charge
+native_imatinib,7,5,0,1,1,0,0,0,0
+redocked_imatinib_windows,10,5,0,1,1,0,0,0,0
+docked_nilotinib_linux,11,4,0,0,1,0,0,0,0

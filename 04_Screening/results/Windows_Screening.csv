@@ -1,0 +1,6 @@
+﻿id,status,best_score_kcal_mol,n_modes,validation_level,platform,interpretation
+DEMO_CAFFEINE,REUSED_VERIFIED,-5.858,9,EXPLORATORY_UNVALIDATED,Windows,Exploratory educational library; no efficacy or enrichment inference
+DEMO_ACETAMINOPHEN,REUSED_VERIFIED,-6.709,9,EXPLORATORY_UNVALIDATED,Windows,Exploratory educational library; no efficacy or enrichment inference
+DEMO_ASPIRIN,REUSED_VERIFIED,-7.138,9,EXPLORATORY_UNVALIDATED,Windows,Exploratory educational library; no efficacy or enrichment inference
+DEMO_NICOTINAMIDE,REUSED_VERIFIED,-5.628,9,EXPLORATORY_UNVALIDATED,Windows,Exploratory educational library; no efficacy or enrichment inference
+DEMO_IMATINIB_MONOCATION,REUSED_VERIFIED,-12.654,3,EXPLORATORY_UNVALIDATED,Windows,Exploratory educational library; no efficacy or enrichment inference

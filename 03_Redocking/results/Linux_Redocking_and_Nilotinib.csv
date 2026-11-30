@@ -1,0 +1,5 @@
+﻿seed,classification,n_poses,top_score_kcal_mol,top_pose_rmsd_A,closest_pose_rank,closest_pose_rmsd_A,top_pose_recovery,any_pose_recovery,compound,platform,date
+20261024,REAL COMPUTATION,4,-13.221,0.3606,1,0.3606,PASS,PASS,Imatinib +1,Linux,2026-11-16
+20261025,REAL COMPUTATION,5,-13.195,0.3708,1,0.3708,PASS,PASS,Imatinib +1,Linux,2026-11-16
+20261026,REAL COMPUTATION,4,-13.207,0.3742,1,0.3742,PASS,PASS,Imatinib +1,Linux,2026-11-16
+20261024,REAL COMPUTATION,2,-13.709,,,,NOT RUN: no nilotinib crystal reference,NOT RUN,Nilotinib neutral,Linux,2026-11-16
