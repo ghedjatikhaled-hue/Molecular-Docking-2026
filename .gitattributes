@@ -1,0 +1,5 @@
+# Preserve archived resource bytes on checkout (including CSV CRLF).
+*.pdb -text
+*.cif -text
+08_Scripts/**/*.py -text
+*/results/*.csv -text
