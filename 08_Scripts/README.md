@@ -1,6 +1,6 @@
-# سكربتات الكتاب — الموارد المرافقة
+# شيفرات Python المرافقة للكتاب
 
-السكريبتات الـ17 الأصلية محفوظة دون تعديل من حزمة المرحلة 23.02. أُضيفت نسخة V4 المطابقة للحزمة 23.04C-FINAL كملف مستقل. اعتمد المؤلف في Stage 23.05D [ترخيص MIT](LICENSE) للشيفرات الأصلية، ووسعت 23.05E السجل إلى 18 سكربتًا المحددة في [سجل التراخيص](../LICENSES/RESOURCE_LICENSES.csv) في حدود الحقوق التي يملكها. لا يشمل الترخيص البرامج والمكتبات الخارجية أو ملفات أخرى تلقائيًا. المستودع عام بموافقة المؤلف. لا تُعد هذه حزمة تشغيل كاملة؛ ينبغي الرجوع إلى البيئة والمدخلات وتعليمات كل فصل.
+تضم المكتبة 18 شيفرة موزعة حسب الفصول. استخدم النسخة المشار إليها في تعليمات التطبيق. يُوصى بـ V4 للفرز والاستئناف على Linux؛ يحتفظ V3 لأغراض المقارنة المرجعية.
 
 | الفصل | الملف |
 |---|---|
@@ -15,7 +15,7 @@
 | CH11 | [01_prepare_library_v2.py](CH11/01_prepare_library_v2.py) |
 | CH11 | [02_meeko_parameterize_v2.py](CH11/02_meeko_parameterize_v2.py) |
 | CH12 | [03_screening_runner_v3.py](CH12/03_screening_runner_v3.py) |
-| CH12 | [03_screening_runner_v4_CANDIDATE.py](CH12/03_screening_runner_v4_CANDIDATE.py) — مقبول ضمن نطاق Linux المختبر؛ اسم الملف التاريخي محفوظ |
+| CH12 | [03_screening_runner_v4_CANDIDATE.py](CH12/03_screening_runner_v4_CANDIDATE.py) — النسخة الموصى بها على Linux |
 | CH13 | [ch13_crossdock_validate.py](CH13/ch13_crossdock_validate.py) |
 | CH14 | [ch14_enrichment_metrics.py](CH14/ch14_enrichment_metrics.py) |
 | CH14 | [run_posebusters.py](CH14/run_posebusters.py) |
@@ -23,4 +23,4 @@
 | CH15 | [ch15_scoring_guard.py](CH15/ch15_scoring_guard.py) |
 | CH16 | [ch16_extract_plip_xml.py](CH16/ch16_extract_plip_xml.py) |
 
-تحقق من [البصمات](../SHA256SUMS). بعض الاختبارات تتطلب أدوات خارجية وبيانات محضرة ليست مرفقة بعد.
+راجع [دليل التشغيل](../09_Reproducibility/REPLAY_GUIDE.md) و[بصمات الملفات](../SHA256SUMS). الشيفرات الأصلية المحددة تخضع لترخيص [MIT](LICENSE). تتطلب بعض التطبيقات أدوات وملفات إضافية.
