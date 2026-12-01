@@ -1,0 +1,9 @@
+test,status,detail
+T01,PASS,reject expansion: zero batch launches; file hashes and mtimes unchanged
+T02,PASS,later orphan prevents earlier new job
+T03,PASS,"actual Vina: reuse caffeine, compute only acetaminophen; prior files unchanged"
+T04,PASS,"actual pose bytes, score and modes vs archive"
+T05,PASS,both reused; scientific outputs unchanged
+T06,PASS,five archived outputs reused; zero docking
+T07,PASS,changed seed rejected
+T08,PASS,corrupt saved pose rejected
