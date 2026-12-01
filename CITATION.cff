@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these companion resources, please cite the project and identify the file and commit used. See RIGHTS.md for file-specific licenses."
+title: "Molecular Docking — الإرساء الجزيئي: companion resources"
+type: software
+authors:
+  - family-names: GHEDJATI
+    given-names: KHALED
+repository-code: "https://github.com/ghedjatikhaled-hue/Molecular-Docking-2026"
