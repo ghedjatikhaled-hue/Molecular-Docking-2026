@@ -1,6 +1,6 @@
 # سكربتات الكتاب — معاينة خاصة
 
-السكريبتات الـ17 الأصلية محفوظة دون تعديل من حزمة المرحلة 23.02. اعتمد المؤلف في Stage 23.05D [ترخيص MIT](LICENSE) للسكريبتات الأصلية الـ17 المحددة في [سجل التراخيص](../LICENSES/RESOURCE_LICENSES.csv) في حدود الحقوق التي يملكها. لا يشمل الترخيص البرامج والمكتبات الخارجية أو ملفات أخرى تلقائيًا. المستودع يبقى خاصًا. لا تُعد هذه حزمة تشغيل كاملة؛ ينبغي الرجوع إلى البيئة والمدخلات وتعليمات كل فصل.
+السكريبتات الـ17 الأصلية محفوظة دون تعديل من حزمة المرحلة 23.02. أُضيفت نسخة V4 المطابقة للحزمة 23.04C-FINAL كملف مستقل. اعتمد المؤلف في Stage 23.05D [ترخيص MIT](LICENSE) للشيفرات الأصلية الـ18 المحددة في [سجل التراخيص](../LICENSES/RESOURCE_LICENSES.csv) في حدود الحقوق التي يملكها. لا يشمل الترخيص البرامج والمكتبات الخارجية أو ملفات أخرى تلقائيًا. المستودع يبقى خاصًا. لا تُعد هذه حزمة تشغيل كاملة؛ ينبغي الرجوع إلى البيئة والمدخلات وتعليمات كل فصل.
 
 | الفصل | الملف |
 |---|---|
@@ -15,6 +15,7 @@
 | CH11 | [01_prepare_library_v2.py](CH11/01_prepare_library_v2.py) |
 | CH11 | [02_meeko_parameterize_v2.py](CH11/02_meeko_parameterize_v2.py) |
 | CH12 | [03_screening_runner_v3.py](CH12/03_screening_runner_v3.py) |
+| CH12 | [03_screening_runner_v4_CANDIDATE.py](CH12/03_screening_runner_v4_CANDIDATE.py) — مقبول ضمن نطاق Linux المختبر؛ اسم الملف التاريخي محفوظ |
 | CH13 | [ch13_crossdock_validate.py](CH13/ch13_crossdock_validate.py) |
 | CH14 | [ch14_enrichment_metrics.py](CH14/ch14_enrichment_metrics.py) |
 | CH14 | [run_posebusters.py](CH14/run_posebusters.py) |
